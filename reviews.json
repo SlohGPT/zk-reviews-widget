@@ -1,6 +1,17 @@
 [
  {
   "source": "booking",
+  "name": "Yuliia",
+  "location": "Slovakia",
+  "avatar": null,
+  "rating": 5.0,
+  "rating10": 10,
+  "time": "2026-12-07T08:34:48.000Z",
+  "text": "Провели выходные в чудесном отеле. Все очень красиво и украшено к новому году. Уютно и вкусно, сервис на высоте!! Очень классные завтраки, с вкусным кофе, и омлеты на завтраке украшали очень красиво) СПА отличное и удобное! Вся семья отдохнула и мы отлично провели время!",
+  "images": []
+ },
+ {
+  "source": "booking",
   "name": "Soňa",
   "location": "Slovakia",
   "avatar": null,
@@ -19,10 +30,10 @@
   "time": "2026-11-23T17:18:07.427Z",
   "text": "Nice to stay",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLeJtpWzvlTzVhQL82MEf49iSvyXsosqsmrkqeQdRjE1Y3CoBZMlo89knR6-ACJ_9XmI7UW9bncfvIFNdH3iLq0Qbwi4sumoD61o2SesI5xSXU3OHYtojpaVVIcW__Slff7DU2rwClu-S0xV=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfzoT3ZQpR7t--8vs5i9Dw5HwcVRNIk2oZELnoIowXZdi9GvlAEkqInx2T4KQEh7os1eAgeCm-XZiDSwTqqoHuv4yW0bDVbvgWpdRKcKiZbFHDrnDZSQwpSrwY4k5XGYlaLq6N27rmJUS8=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdoyQqcsVT5d_vyFsa-ZvvyIrbxBMOhL-wBpT5u0nozP0937Dru7fy6y454QL97Gr3q3ab6VJx_K12a4vi0nCqT4rklez154ACcmHqvjKLI7u6OQ_J5grNGMXK3fYmpHv-ARL-_v86nuHmi=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLcTdWwaH0LYzRi9zxSJ7Qya5ul1NPRm4skTpsGSo4u7-fVL6QBiHMS58aheyEjYFy9PE1Wqrqkflu5akmqIlatcPEh-GLfq0-kU1WHAGBSZq9ndCVtEdL11jKp_XWmwWC2HQwPFUAUSC9pi=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeT97_1DBN6vE4Yz1NS09hlgepStap-9EnTKEoq9x36bh4W8_z-Q2R9RsY1cnIPTegeHn6i51YPg-5-06-uhDYvHmMK4kEjtqqFK6FEBIX2PZ6lsoh6Qf1bE9kr0-hQuiqgoGFGhBWRqHtT=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfzxWygDeNgPAC8R8oCycbTiEEn6oOjAyI7dFlam2Ewe2aDr2AsqMkUgMuD6siRjpd20hYIcgXpuHhkwNdSnTs4MiK1_DqVe5WkAeJzmUKx_Fr4a6mg6F6YGxDyW4G-HjJSEdTZknCsEAY=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfCPDDoaciMOGUxKmSuAZVbkrPqPZL2kEF-2CEEsuKSqWOx35iBJW16RzGAtKTommB6igIJyh69a5AXE3tV_ix5qxl6W_ItRoKoTT3qM0lvwSRPeyWL171fx1wI7hoyCXHkUn5YPJbrNvjS=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeDiGuYGQQS2xiXHTNdYWTWohr7wmk7EP5n6DyM3ODy6KFPRwQIhUgbP-8io8-Ls4J-_cmkQmYH8pR100MWITM47fdd85B2zzFwTGFIpo0s10tYuO-hek24YzPNKUtwszt5nfs_z6wdGGhu=k-no"
   ]
  },
  {
@@ -56,9 +67,9 @@
   "time": "2026-11-15T20:18:52.092Z",
   "text": "Cez víkend sme navštívili hotelové SPA a musím povedať, že sme boli veľmi spokojný. Oddych vo wellness bol naozaj výborný, všetko bolo príjemné a človek si tam dokázal skutočne oddýchnuť. Chcel by som vyzdvihnúť najmä personál SPA, ktorý bol veľmi milý, priateľský a ochotný. Vždy boli pripravení poradiť, pomôcť a odpovedať na všetky otázky. Takýto prístup sa dnes naozaj cení. Ďakujem za príjemne strávený čas a skvelý zážitok. Určite odporúčam návštevu a radi sa opäť vrátime!",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdYkLrus0_dEMueJ60tEeAxZVZjxAzKMxn3xGo0QCjWnWhb96gfjKqvuCPZdasFoXKmmDI8tjVjbbCsenCJAV_F99qkGx0j1tcf6Ydjr5Tj2YQ71wOxGEPKXpycKB_d_Ppvehp3ovqC7CzQ=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdXQc8wn-qnSZK8DDAPz1qo3O3xPdmUyQeXBD9UaeKKuJVv1nVOUPAD_CLMaESc3xzm07M1Z21oGGTCuq5pB27f0MUWKvmX3vWJLCJBOxOASqqsj1A42rGcjEPFzvy7TsxWVoRdqZ4LpvU=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLci6BJigVDAS4-xfsLRshrMq3emnn9kPvL12LqBdmF999c6wBS7Dz1VGiw2dQ9lj6_cXlgn_6D22p_M6LoJQN_dnoDq6mnTyT3KykxAHIxmmo6365JluZlwngNlPemceksylDiVnDfsBZQy=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdiAug1eAxFk2V9M1FQvCX_WP6I7RVL8VCChKQB0HxzgrW8Yiqm5WiIqhoDyr8G8sVEfMo7aQ_ZKbNn5WLZ-jueVEjrEv5cWzo6Ck7wpQTBYycIkiFAVRAZiQRagc6RHyjAWIBFxwSbEl41=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLecvIz1DekLUhIb_sZQq5aNrX4U1wJ--efmdxav-lpeE2I6etRx4giaRGnGZEQ3hpt84rlNoqn7wZ737DRm3W2kM1gJnzqOvTtrQCxiIQOG5FIthG9lrxWGLY_emcLBMWHLN_ZIJ0qhweY=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeu5OHMw8SMA5Vm7Y_W3sIbRVYDF1W9ApqjBKmU0zMB3r8SHev41siK8fhsnEmwLPR3eyqXeW-MaCpsYXaR6PmAWnEKYhsVACKvDRU73B5zCJRzhzVZdT5szlsDaM82GSJwB0evVBe763-t=k-no"
   ]
  },
  {
@@ -156,10 +167,10 @@
   "time": "2026-10-12T18:25:18.073Z",
   "text": "",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdsKAPNfgn_Tyzty64ARlMkor45gJcJLWl-am8mRjrVySXbRqONYb-BG6T8nAjLXVRPKzkNLSQmAtQWpogLHh4wzn1zcgCYq-6xWIWmcWYy783ryBknU8Vfi0s4J8uy29H0nHwbqn5SiAco=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLcTRFupF32CnEXOHqpVRkSZyxDPs_EzSW7IzxQqp42A7IX1Qcuqu6OXndnErYorkwL1bIq5BaQdifqO-czewqapnsgxVzXLzPo2yKIpdjEY13wCwXtTOQ88QvHdo3TJpBPOjDpaCsvwNZg=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLd2Bw2ZpTLelXdy902H3Z3-gE35w6vRyUoo9uCKd4N0aLphDuSHDg11QjxDuoFusPNlalcl0tryLhADQrL8cIOoPsM_qgdAsrgjCrDONa4BHmqyFTD5NDkwNETwSPTCRZdnfQFAdxV3iW3C=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdL-l7gtrVNByaqYMUZCK11_8f78S_yUkhX50m5VzsyVklvIGU5NtvTCBgfvAancPDkb8ZrkVNyIbW5tHs22ySVZDRYgEna14E-uoNGgCxO6E0QYDdaMBKyjOMdmQ0tuuO20HrGtV2L34ul=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcSFILOQnwu-ptATBOijh6EGxCWM15-C2O1KnpSIGXYRhs44YsiavOzigZojY8brb5f9a9QKocXA9V-HEiKsOI3OiCa8zvCZlLGb9jtPO-_h29kmt5xoE5nxWMSzHIyEYpoEJG3PejV7_3A=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeXxQq6DEEJmEMrz9Kj_X3d4Rsu1kJd655MC6q_-c7vr4b9hvcPtdbic7YxDKvpXy2FSJYZtbOGo-gnwXbpip3N5lzJYR-WglFE314WkVoIo4i6XvtaXTCyBtLRo_BYindW9n83l4bGtP4=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeeT-veWBt01zMOweiOY8zZyIGPXByY2idBG4qgXlyJje61BT-YrLmauMhPp46WJ1pKtS4JZuUhtKYvCVWMJOnJHF4OW6A33-lyqYYiTRHaxhvJt9mirKcS5JEx4oWgwBRHv8E4M8yjVDYm=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLf-CwIvbniiZAba0PTdU79B2gNv6VRPQ7E2yPq1CtX_4RhRVUimrztTjCpaZGLHgAMEzxzgnPCruD8aADqWg4pR-0bP2z9RCPqOh94S8bzOB0IPQTJcxcpXq65Q9eIi8KIosdh9X6VulIPH=k-no"
   ]
  },
  {
@@ -236,10 +247,10 @@
   "time": "2026-09-23T08:52:39.208Z",
   "text": "",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdf2nQyoh0td3vKRHajwGnE2CBsFKyauiwB2glwf2Ncf60NH6Kz-G98wGZdd1pMIny7SwAF-Rgia7EE72rYOoEuVmA853KpVl3CFVDS-hFFxQPMubcQd4DIREQ07cyVey6z2QqOU7vbmmDa=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfriiqe3LZwUJ348QA4FNTTQuqdah1w8wzqT1JJjJVI9uwnroFZvgfC57aGMEESoRl5DRHp98R2xqRM7P3ERHLX-XmcbD2EtS5PKN9NVe85SEz6z_QNUaC7qYgXiYY9I5gYVSxP_hljoYz4=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLe02E1paN0B_zTsVaqVYdjXaY9VEEHsQfY4WAhb9f3Kn6I_oNljozeXWfQB-mBIG6o5lAoZp9aN4WrbRK2O2qPYOHTCW7WwiRpGG9ngwLnxxmgkqD9HcAaz5AL9QedVLtBk392SpbtTN1Qq=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLcqAeNXQ36f588KiWZ4-IpqLFA6DMRvOySBvuupFBAgrXicCBBeFqSkSG6mwdHKZSX2IN3BM_TK4Mo88lGWMNbcP2a8vbwkhLqyhCdyJzB-n7waofKtcvFCMY-vWJF3-50PVDsKOId3VyTN=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLc1SQnP4CprI_M5Y9I0MH2NuEvDEjJPbX8S5JXMMmpaac_9MQR0RoUPJGzy383RXwAlvcg3y30vmZx7S8npcy32HVtBZGCCC5NTZayowFbPA2c-L4URyIufPwJDKGXJi7_TkVoyro31PCEQ=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeJwcXiD547mI1nNenw7EMzp7p1sSM9BTK3tmRd7brMF8n5iBlvPGVi2ICCNZ6V5LXzpY79cdyUscISnLHknVMeQxi1_xZHXpVT2su0SClEmeGdaNMjp0FyVDWWS6y9VEc2eDqAIWwbv5f-=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcLDZXU9NgzCaiyQBcwyC-NqL6_aT5ppTVf16PM3I7bd9AHjLFoerAlw2IIDvzophge_e_r1E9sH5qx2xl9mW9kPOk2r7E_VyDtNf89IwpT_i-DbcgOPx-oklqTOKFe0PlN2YkE18dTJuN6=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdfB72ijEhHKNzNN_ZZ8osR9g5KlNJQcpWpHcV9YKw4VGSL9N9Dm54_uAQjh2ZZVUVXp12fL6jJl0sLmRZoBXo6WNpiyXZK_1hJon4Zciiv7xaSfZfbYdXkRYZlVYQz4nHoD1ZQ2aXCeyX5=k-no"
   ]
  },
  {
@@ -407,28 +418,6 @@
  },
  {
   "source": "booking",
-  "name": "Ursula",
-  "location": "Austria",
-  "avatar": null,
-  "rating": 4.0,
-  "rating10": 8,
-  "time": "2026-08-11T11:12:04.000Z",
-  "text": "Tolle Aussicht von der Terrasse auf die Burg und die Hügel von Nitra. Großzügige Zimmer, voller Komfort, sauber. Gute internationale Küche.",
-  "images": []
- },
- {
-  "source": "booking",
-  "name": "Dirk",
-  "location": "Germany",
-  "avatar": null,
-  "rating": 4.0,
-  "rating10": 8,
-  "time": "2026-08-07T03:54:42.000Z",
-  "text": "Sehr schönes Hotel, sehr gutes Frühstück, sehr schöne Zimmer mit Terrasse und Kaffeemaschine",
-  "images": []
- },
- {
-  "source": "booking",
   "name": "Henrieta",
   "location": "Slovakia",
   "avatar": null,
@@ -447,8 +436,8 @@
   "time": "2026-07-21T14:16:18.447Z",
   "text": "",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfyCL8oezKfC5IKs5PoIBMQyy0-9GXrl5XkTXkoouBcWnhBkwVTu-YdbSsWZRLlasvw5NUPpos5RyMael6ZHPIsANzu1UF5QHoxSXBMiqUhwOItDR0VYnJ0zq689u4mXUWr8BsasU35B_QC=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdgX60VdgDwA25jXw1PMmmPVtr6faZhh8LsAv3fgtnfTHnuoaUYXhS0BLa-dDLYeYo_sXF_Y-KPH7p5dDpxhuQcI6BPF0VZBsea4OWYV2RszKmUiPDVgwAJliwyVp0JryvF20pT9iHzVOjW=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdp_En86vFCbdyUR0GdnR_n9lSIJf_AOh2xg0j9fYbv0mQk3f3OY1CYEBXR_uDW-OpYI3EvgOP5gVjp3Banuqfhlcf05Y7GKcWvBTz7ldyilA53EcwRG6Fl5fWckd9OmVfLn4yk8cuCruEs=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeH-5IKAOF95RIpYAvKRUlfDm4m8MWfM-OWITbNjIDs6wfHtCPIICztqXnMPX210Y2uRuc-y9JwG_6Ur19LDvIXH0W8u1Cjg5w5RFvsCYTX7THy6w9zcMDlkiYX4yFGPECp6sctPabw6nAp=k-no"
   ]
  },
  {
@@ -460,10 +449,10 @@
   "time": "2026-07-20T17:32:12.633Z",
   "text": "",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLe9ISPCl3H1IAysKyyDZ-doiBRpP7wWp9itfxirMjfQVLXAf4_WRMDDw-F953-WTlHt4mstMFCw69bGeN7m5P5VBYMbJI5L2i1q4o10ATDjZ7rg7H8G4J5hQLTtnfDEfBVXCMghOcNMRIPK=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLeJiPwWKppK_ID60HQaFUUIbnZrjd47OR33JOWpCAVTZ66kjyFeuPHEUrqR4Hek66BKEJyffwrC-CfNV6AHnWboVOqklpKKwW4QOZ648hUDum-5fW6GSaIcN_KqnvDPWqDRM6j7T0eTl1WW=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLcVDy-4DCSHZVsgLbjEH8gE3W8FpVm1dVsy6rgCDp6VZI2xE7T4htEK1gIX88cqIZ8CKjT7Cq0Egh9EZUW36AFOxRiWCfR6GAum433LbAl4RVCVCKguG2Tf_fQnpWAKK_5ajsBg8851_6gn=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdELQMAqKpCnwUNOHbUyCHfJEKHbFKGSSIxiC0t2LbLH6hJsy4WHBOXczy9Itred1iYWWPU8Rw_Oosd8Y-czlKFIR_ycY4KrBMPdMwPKNDBVWAd7SWNestbS6qxsqClHvIShCIs-6KQFsC6=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLftDe0KAhiZXhGZJ6qdtielojT-9NhoRgjKep3c0AMeBKVuOlkEv2f_0IhWnO2AZtYZQn1IkvjYt2cU8EDF0wKS_5xVnrEgrEQ7LTKaPzLta3nVSSdScdFonb7eoK77S7eO7gl4sD6rovoW=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcAbeZJb5D0wyZLyqZt-iNCBZWr5RLoPgg6FGf71NUl1b37KPxfe8wk-NxWzEOhN19pQiBN8-QnLNSwCnvvHVOKdIz6Gf2FhrMION1v2IK7ISIrgtl-Pt0dUXCCNYEwptPQ0rtlLfSN_aRd=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLc-w2vTDieK5kirUDmzrph27kyApn2ElhQ2hU6t0WxcqJuEngr7ZqFxJlNtbbOi8ob4vK5zynfA5jvcupQFhGr5PwjOn1W_cuc5j2UtPvsNSUdvMjVN-7O__HVJs94GGBsdvOgiroZOPTuk=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfG0VMsCPVTU42DVVS3NCqxAafsH10F307aM-BrKahQ69uq64tsd7Qjb4xIVjB-swk-GrfLEah8hUPnbHMhjMhVSrjc7wqX00M4O1iXGPYeUyvit3Il2RGemsRw_Jjo-a9CPJyRCNatCGkA=k-no"
   ]
  },
  {
@@ -538,9 +527,9 @@
   "time": "2026-06-07T12:00:20.265Z",
   "text": "Nádherné miesto, dokonalé výhľady na celú Nitru. Vynikajúci, šikovný a milí personál, veľmi chutné jedlo...12/10...dokonalé.😊",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLf-CGhGVP5CmoLD445e2AkhW9lDavRr3poCigzbA2RUbXzBNgnl_lPG7nB__VCO0fFbr1rufijVlnTp9EWgAgWd1vRAq3oVRBLLOEihb4ialtP2QShJZIbnj5PNSz4iisMonjR7KPjUxzw=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLc86i-o8S9uUgcmSwZeomNmcRLSjsGaIyBzsV5q37I_XIQE0vJ3lZNdySXxOWc7AeJty9m3Bk0LaViDhoKTQMWUhcU3r6Gx25pH1SFLjoLq2J3Aqmbsp9_TigXrBLV0S3x96_dk4f8_SsQE=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdzWswCEmDqo7RCnhVWPXqwxdUIz077v-PFN_xYwxCiJQ_qQvxw1m-pQW-64ti2CRVQANWGDBS17EcmDWDLi2rPKLctEDCNp1Mtk_rJyuCKeFBmitokj7o4u1yE4EnMsejAQs0tOiT9aB9T=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcl4wJ7XtPp9ho7LRG0A1WFm3StLvNBM4cyiNxUw5bu6BQwOfXoEmjXsWYxBAfDSoR6XSjdrufqjfPM_o6lPJUl6SO6KywYUIhIz8QOPsiE3K-951Z3wfuxvlWN4qJj7whWfIXvnP3zHIg=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfo7XbNg8RlZToH7UmfVEFPzwoKfFonaJKHKN7XQYcPSfRvGJ8Kr1Vt8NKBCfkEkvccRlQKDQxN7KHLOcI2_eLQ9GCM88TaMAuZdP4Kn1i19D35l5_wDqbW9HL7Q_e6A5qcEGfDDD92E83i=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdwfQKuU1Aq5Mkzs18gIXeilG-1DkfDhZWlSONq_RXGOZmIjTwFOsWTsRe2Lhfkc0oE6QCWOev3p50w2I7JBaGShqo9Cvvmy6J69HJTOf9Ru52hExeHDsVg2YXYr5Mb-egKIjRg_3GRu8iz=k-no"
   ]
  },
  {
@@ -582,10 +571,10 @@
   "time": "2026-04-21T05:49:30.825Z",
   "text": "Great hotel with a beautiful view of the city. The staff is very friendly and helpful. The room was clean and comfortable, and the breakfast was very good with many choices. Only the ventilation in the toilet was broken and the wellness area is open only until 10 p.m. Otherwise, everything was perfect.",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdkqihIFLWuZr4Poo3C69XoNlMfoSMp49xAKxDozJs9hN6HFlc8KBjZcUIXKtlcFX1QR3lFey01N3A74ele8yaGGVjchrQHKGGZbw_tgs_KKSnc1zHut10oETXC2_KfUKwUGYk7oREw2XIK=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLd8cciXesHadjZlCyOBb6_qod-YImWi9DIme0gfITpvUIRQSUkQYjtSgD03aYBnvoL824UZPAe9zSBoRqFEKx4nDeusBOhanRZU9HH0gJDA1EKiM8JlaT4pQcsB_GqXC_k6FvpAdSjTbnXr=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdTToEeTdRSRtBevhr1DrgbhTts0oFd-ppzDaHTUmSewUyQ6QuelkuwY47GsL8OlwYkFZWYC8kIOKtDWCglg3q8kZ3eLrSPqcx9lHwFBCluNx3Y2ULuxIs5XvOEPYUgDPDlpN89-lgVERqP=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfnzIzWnOxEELpKm5afUjHQKaItAxfqKsI2bCsIql8uE2zotZZMwgBi-lrn30f4HfOHzRnKGCXQAzsZNN8kAI12riosP3MH4GYdA3c_1yzB9UT2wTxMRifiZWVEvEnJEQU0TCiMpxAS3Po=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcMSoO4bMwA0Nw0Bhi3a2ueCFXQ7SiBDnsGy0-OjBaGEPFOvDY1NXmqAFB-WGbF6xK3DwsIy_7GY3qImliIR5jsCHE2r4CT0Lw_zOMBv-oOwJtJegqGP7UQ0G8YO7u_mbZXMjhm_1ynYstV=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeAxmg2CfF7fwFsz54DfGPPXZYBqTwYPOYHML-0K3E3NvQXoz3VkXRLccmnGffMmTZ0_kETwjepA3jrxQ5VCF5COlOTPh4095cCK_6au6W4MHMM2Z4iY6_y1LtlgAEbs2YaUXJxB746uC84=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfucuuAI_8UpqNQnD5hqKD-IoxR-qGJ7YzOYcc7bgNETcCjNGV7eh4Ml8Iz57R9j9ge9CnxNkky9RuNRCCF33mostJ0f_vaad37hQo_0JkEo73xWOiiqLSt0wdocZE4-lo38FKm9WMeXWWP=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLerl9cno6Eg2w-MlkniVVgu3TrqztsapqrTQxe_uWDRPu9d0U3rYgWprQO5d40gCbbjx2b0rtsXOCWqeTi5H3mz2nHSdHVQFUTRbkTIdovAs9WWUA7MQHVT6CapqokNYNt-e-lnFqFS3ok=k-no"
   ]
  },
  {
@@ -597,10 +586,10 @@
   "time": "2026-04-19T13:39:57.929Z",
   "text": "",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLeDSSc8RK93xZ5llQMOMr4f0lvVmDZ4Hy9eaDFzAE6KpAPeBdYvx8BFcZ-fBms1MxjdcW2YWVT-Sisscmuon7uvcBaga2iy4nWIfSfiZcC9VF29Z2Z4MKpiUKq9wxe5Ty1XW1XHvjbLXahz=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLft9QH6J0vpEyZiJnQK3JzsCF8ZVtEG2SjKnXZ5qAtO5xLfybiQ9OdvrpYd1tG2YlxjBdCYtir35cSTLfWYxRyLmrAw4RK8eCHTmO1YZDUw-G7jcfB2MPOcTncfhAmGOekhr2eyEjFF6ykl=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLc2v55SCgneuOBe6ege5iph_d-TExnq9epBA2JwrAA1hiBLEXDIsH1z5sa_gNse8rqgICo1azWPGyTAJuFKq2n6vzdS6SfCzKeerF_LVZ5cBX0oFR42DMJAD0RnU0zcdVJb9YnNdhJzVL4=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLf3zCVDLKZMB-HuANC1nZxfUQp2xADss5h-kuUutueY0itr6PxLoXT5DddihSS0x9C8-6CpW4whAYelHQxw-_NwGeWPgzKV6ZQADWzu8nTjWV2FQUgBlbwg-Y5IYSBq6yk4a4EtwKmMFog=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdGG2Y3Ui0Cz35YoP6tK3QHTZwvp4sX2ebNAeXcil5LythmrzquzNsKCTLc9lTjjHeLgBDFvos85oAWsagYZKQnpH8nBaJRVIPDiYSgXPCrcNdwrMUb2e3a-DiOuFxmVpuKtaYOMyo84Y9P=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLf6BYao6-CQhn77rnAx--5O3KwTEqDpigrFUojicYybZqvoFlbNu74QPXxNxF5gE4QBq1Qa9CtdLkF9U8t68bD80BGgdhf0jA8DJBijnXeNb-aTFTaTIjlEJRO2dbZYkrgJRXDjeMrbA-FI=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfjxecrbgo4Zvt8P5lR32JaqbXfBASAVP86_DfU_WiW8lgA_47Z6MdGvgFvj5W3ZlzUeubfM5oHheecgPqwDgxr5hnWOLNqwYr5koG3RQeKKPXYpvY1Cy13gPbOjEQu6OJQKxrr_0R7vRk=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfFT8cIdEezHmfNITayIBpFPABcyOZTtNLlbxmkR--fiihx78BIik_2M-v7JpWJT8YFtdb5iDNZpZo9A5rLPiKl2oHelmkuha1eeoWQoVZ4WtlmHHLs4dK06dDfDLTeQdI3kwaGjAOyI_M=k-no"
   ]
  },
  {
@@ -643,9 +632,9 @@
   "time": "2026-03-30T14:58:34.511Z",
   "text": "Wunderschönes Hotel mit Wellness toll gelegen mit tollem und freundlichen Personal. Klasse Essen haben uns rundherum wohl gefühlt und kommen bestimmt wieder.",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLdH_WOhks0B-95O8EKuYyUMvJOw_x75pYFO54NAt6TJCj6az3eBg-hS5QlK6uAGGkK0HYvaOwx2_eJabX08NAtkxTVIECBlpe4i_ZnvQQi6XClCqmrtVX387gK0ADb1O__EhTVYl11-mJcB=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLcTFjpbcHRnt9JI1CH_HXR7eGTz0aUoMVpOoDbOus4SvbQVuJj-MeICkI4QOcSiqIrMyWEUXelANZ9slLLYOSci_I8__-RxkfSIE3_uPomLSRTSpY30DOLFzldhtuddcaC9F-2GzFhjApaO=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLenQFhT_xJqy_h3atjQcPJ-RQ06mwbzZw8YikWG0tBK_HmQleJEBoz7kHlsOUk826zOo_PuAyoWEA0Ya9bIm9mJfoaI8xS0UI_3EUoDW9vdfUZxeDZkLqCIhhDwAzqXL66KS7DQNrswl5sv=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcvJGMFI-PijdL3NEGVIWEO_3Z8R3AgVqKtOgnUx2BqQ8of4fmNlRjQfnlVnh8LWYWuX5ycCUeWjEx3SeNyIQtgxBUV9JHT5opmoiqb_CX-Egv4Z3KfneTpEP3w8fYi2L3TbQ6Qe-WZxOeg=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLemQ9j0yV8i46qa5i2Ny8pXlGqtZTNgsRKN-uQSYZnda0HDefp2XEEY6qE2Nhbq5-dDkQxRrbdMtC0MgqC_YZr18c81bd4bHbwCHcMPZedR1nYjCfDIrS__yo8gEEjq28OtbUvS6QdKfhg6=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLe7hW0c1Xgr3-gj4I62JndICXstLCRG5qrCQrcxFC4lxP_sWGXgD07PZZbpX_Uk-VE_xhkjxyh1Mn4OhO4j_bs2-wKRm3OBIh0hQMSu3C5Q8kGDFZzBBahWhxYLnepb8tqixZvSO2N8GJb3=k-no"
   ]
  },
  {
@@ -657,9 +646,9 @@
   "time": "2026-03-29T16:12:23.194Z",
   "text": "Wirklich tolles Hotel mit freundlichem Personal, super leckerem Essen und großzügigem Spa-Bereich 👍",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfz0eoyeoABt5hoP3_xgBVZ7RvQaOlblo3L66ITD1gAsZEIYO1vdG6pIop5DuN6z2JvhMx7VEVq_VFsH-HS8qvP7wF3ssF1HxRKMv1Vl9cIZZ7WNjGaaqvYwkKFWIVTPSINATSdTpmfqpg=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLea7wNKuNlsxegyb1-A1it3fYgvT2_h51Ls9xwbo0z5JUBDAryrla70yDdw2C7QEYTXpfZmOuSR2riDshAOeiu9cVbhoxIUFnMHXjTMoyW_j8_ImNPM1FLN2p7tl8RcTfGC_KpFzLdVszwt=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLexzu3zta4o-Q0U36bOOieteAb35LUd9AOEs3xr4vzbUi3k6egFxDM5MM7VLHKBPbOqnnj-mb8zg_P4t05zOubRBT1TV1u1t5faTJPI-m-0tb3Kw_L2W6y3N3FNQWtRo73lT30oIJv0IBGQ=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdTE1uP2tZtCwxzsGidLlV8cILNeRmkZXK-j0ywKyCvesdK-ckySfdNcddRWOxsOlm12uiWId7RXW80K2wwr8aleOSHxP3wCv9efgsutN6NTHBkUTRxBs_fqAqjERFU8nzOKo6J1gJGXN8=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdeqVVnw3m548ydvzersvdT1SzhFrVk7RdTSHOm5P99f_cIOVYSl6zqR-uN1ai4WnZAre0y5NLy3vx8NceNo9v72PNM3Vd1ztEcMqBYUs7fDUMSue3keCzUM_ixaSj-GXGk9xWGmGyi_F8M=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLejh_kMDuYxlsdRpfEAfS-CGN1idcc7j3Fr143-uJZ8pB5WXEC9FVRZuWaXyIcrsbgkEdr6AWSw96dfEompUrxcQd4ux1_OA_5XFiYp2KaKzioIpGv55qcbZCudtBvYHX5yUkJA8nuqURkM=k-no"
   ]
  },
  {
@@ -681,10 +670,10 @@
   "time": "2026-03-26T07:11:22.598Z",
   "text": "Nádherný hotelik, s krásnym výhľadom, suprový personal ktorý sa vždy usmieval. Sme radi že sme sa rozhodli stráviť víkend práve tu.<br>Wellness krásny, izba útulná a čistá, na raňajkách nám nič nechýbalo a bolo si z čoho vyberať, všetko bolo vždy chutné a čerstvé.",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfuwS67mC1WBtCM6tnpMUIrrq8depkE8Aivlm4wba5Z_hpb9pai0tAfA-8d9eIwbzHRTUahIT0VJD1PPOl5NtoR1pnBWJNLiUxepMgMENaOs9l6sOZM79Cc2l1By9Ln2md017g38ZNtJHKt=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLeqG31slYjQG5JISA6pmhfCepPkukCc2D6GEOhFqPkw4AwqHPvHV1U0kqps7z8u-i09sGwdluzyC_sMXiDshUISG7WyT2y7xA6-678LJkGn3C6LlGo4Q3Pf0lrjbevAq0MCm3mKTGRAos8=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLc0jMnT5mDIRhOHsHeMKBk5p7oC7iVkqJhQIX4uRl2mkVfTnXDJvCt2hAQlr0Z1t9M4FoDiQZRM5-hhAdNW2QK3z_Y3k8cUod7M2cptTmkrZiokW3d0gvxYNaQWZgu2CDT3EquLKE8VRQsr=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfG2Sj9zr1II9HByXmQtNTvFLQdPN8Bf4_Jv9GJcYxzviB_C3RwrwxmV2_HutmBXko_KWu9hKeOK4Qz3YfiqOFitYZ1r-C_hEA-31-M8yWt4fBHPbUHD4y8NnKHDhuB5cby0gBuDPYGRVQ=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfNCOeUl8JlogrV9F1lEM_OtDoBwfDOAipSzhWxFG4x4juZz19VLmJyR9NPB4dBPq_zjqwgheuT91WKIbR4bCwTxJybMfLCVbX9L8oeuKIWXaBrPnn2A99b3sOXBOMfZePGfFoLZ98VBGLi=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfrolmwXXokiP93ClrC-UQh6Z53tSg_kVv4lI_gSw-WVqCNf01T8suSAqUOInsQt167aV-ilSIne972M36ZIdtmswmMBv2NZ6nycb954R5ksVvCeGbamER6yssT5Km72wwYC3617TGWfXE=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLf4Jb28YSyHEI8I3u4K_629Vs3q5SNSqFXctJ90WRmjS9UnEBi8bqHjWTuPdOb_3R_a961EJwyGEYJ80WSAHYpHSAm180M6MeBtfLssmK6m63fTQcoiNNTuJkxYisA5UZim7JcLVwY-mqME=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcqC35u-TWlMh61harzUkqsAujjPP5bS6s-sVbwqzv-bDiCo07mUd5CEYqNc7G3SXxBDiANEJLhOHtv2Sl-vPySu7pmf6wI-KRijWIiz8lR5TcTzIz9ntEt9Lg4GSt_8Ob_PaF709gfyII=k-no"
   ]
  },
  {
@@ -696,10 +685,10 @@
   "time": "2026-03-22T11:40:46.090Z",
   "text": "sehr schön gelegenes Hotel. Auf der Terasse einenen herlichen Blick auf Nitra. incl. Sonnenuntergang.TOP.<br>Exelentes Essen mit sehr aufmerksamer Bedienung. Schöne saubere Zimmer mit genialem Matratzen.<br>wir kommen wieder",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfcEPrmvKNZJwCPnGxItodnC4z7-AGzii2jEuztVdGpzdh2wCSLw5_wg96cu0QsDOgVV037C01bGB-GELGo8hCC0Em47kQCNpupiWMMYp6p2Xwhj3KSfaL847TjfTsHF4dVTplENmyh3a4=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLcg_0AK8aJrEbJE2vnZDDiDXSREmjDPI9-hXRf45RdbRs1pp66q__K3mWrwNUMhhH7rWc-xsNKPE19UTRF6wByZOJuynG7TmatJTDyUvF3qElo4msjmXqYIyx9M8fU3Y05sCsfuGHMqXwM=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLey5S8copFdVrIftu5OCBve8CsazsjlPPMlFzMmTNiEA30u2im_jPhGlXV71teVccYP5hnffnX5gxtcesgznHu6fQAKds19XsmiPtB_Ceue6HaoN_nyC8rRn8b35T0LKy4vzp8bwrwWVoDu=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLcqqUx3xbw_mDejBdhR5iACFVdpZwclfJ5Aiemr_KGldc1bn0LzOuDf4I1W9f-D4SIdODDRU3EVqZXhAjyAZkp5Prx9l2OGMpStu3RHhlajyDyyrNi9FDwMRUn0vJWJ18mLuqNi95xyMDlj=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLePDxPdkui1exVH5Vavp5V3u__EWbOzELODwKT34uRdWxIBwJYt_BxSj16b3YsagRYIFIAMHIAzrnUsPMWgt7M9gkes2v3i44_SUGNszW-cnc9_Vk5ppjT2BKwENtyIBt9R-weVGf82w3s=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcTRImpV4AvYwtwVcuuGQwQsb667mnWvWzf_lzIu8wzCvuNbChAhAoBwF5TYCM2_RKzOxfumd4boXYbt7ccug1MwBZsWkE_yFkEHVzT3PyOx1oPFcfTus0hm2rrs6nRvWjsUBIRh4ptaAw=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfEL8tbzzrr_TeMaxdQoZ7QZQKb2oQjPTsdlhxQrBidiSGNKrPdVlCIFVm1h2Wh7rIwYO8uSpF2KPoI3MQLRXsZZ-5tP4fMJN7f6upPMvO6glwtWh6qi2CQahjBZdOVEIlEIgBuQkZFNh3p=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeNDW-16QQcEn2GuEu1pTQpDwUUb5rhsdxPZKZzfQZvO1wDyGGPe_Y9DM3x3TvefcRRbBxgYWmQITz-3YWL-WUfN79NclRutqkP2L-KtC1Ayo7H5RBRaoLjL3JskA6l8E9l-cnPzavRBuEh=k-no"
   ]
  },
  {
@@ -711,10 +700,10 @@
   "time": "2026-03-16T16:01:48.619Z",
   "text": "Kuchyna je neskutocna. Chodim tam hlavne kvoli jedlu. Vecera vykompenzuje, ak sa nahodou najdu, vsetky nedostatky hotela.<br>Urcite pridem znova…",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfQDOPmD3fxB6qQHPAcv1vHx7fFhRt5UjBjYLMoikZBYXX0ngvCRcvra0d2ESxPiwLHnv6TrvxtNv-MFEJl0Go4KcWmGR_rGGlh2Kmpfrz-a2KFjTuRFGye8Dnel5LNwHQAmZdidZvoyVU=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfWAtJWdutf7LtRAETawi_vrlW0wPcpHbJkYzeiXf7aAkCJPhOJHw329Wb5BrorkKlySSggtN3ztxIJJB6IcOLsJd0gpqsFT48G5A-CONSbZllFLrFis_izqalYolgvR5FCNQ1BnXAnustF=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLex8vh3uich5GFckZzpKQKoCvHJgNgvClaY_8vuXlUs0wvqFG6Y6MdChrdYYLy8_CHLn8s5JCmY5bts5N9OatfFsJMuIEzkKwCh9oS0oa7xO9efMxnGF38u_ddcTKPIO3VUjNDkQ6XdMpw=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfS2hrKIpC6n0pMdyMcb1whsoj96vobIxC0920AuZbSc8lKUo9OCz5o2py6z2rJnB9UDing1Agwbu_x5KpQBqLFiXCnJX4ExJXOUK4lqa0qjMOCPftT3-lHWQC4o_RFBHHKado4WitBkgM=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdvfD6B_wxuhXzGpuw3MMHNSqlu3bYFCoOnponDN7n3Z3Xnjjpw51rYuLWGQKQ9FGAZpvdg7HuMoYlFKajwdJPv2MyGCjjSX3rUZmvSbGW28zvRusxtWNac_nA7BKKX32Nv_NMMF4uEY3k=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeYddWE8xiyW1MuFdKJALKthC2F_Tc9gRnijxnFzcNumg5-7S8DMpdtBQkS1ezluSvPImF0uuW2vW7FRLgt3JvBU0bjFqGu_9ckuS3GhLcf9OeyCVHYCa39eOL8bnyJbp-sXOftTm5wdeda=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfR8Mv0fzLCneeAWLMGaQt2T3vrC6A6gzTrJFAYDGpc2-ocWH5kboLg4CP7erquy7Dr-j1DoxVOiqXTCsW8OhGvh28GOVvTPZCSSsyDooaTMNGLz8MVGn306v9kkgCu8ckwnIQFJ4pwUo8=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcqYss0_NOrnEsrLepmOfkVX7rNCMixBRxGaD5-wSNCH9BqFURC4B_5dr2bEdBss2l3baNyKbyjRMkP_BNdrxO4QcOXeYKOnz1mReY7v7XfD3kleMSU8nFMXTnd-tAxuZXDUINOV8vC8jM=k-no"
   ]
  },
  {
@@ -757,9 +746,9 @@
   "time": "2026-02-17T14:30:28.558Z",
   "text": "Úžasný zážitok, od príjemného a profesionálneho personálu, cez krásny hotel s nádherným výhľadom, wellnesom, pohodlnými posteľami, až po fantastické jedlo aj vínko. Ďakujeme, určite sa vrátime.",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfXY8-5IE0vqvYEeSSxCjYeghnOXWg8vmGC8UKgll5pOIOorzA3I90AiiH5QqQJJK3dYH0qwsc2KDKQF6qTZK6kIeD2xPPc8ANzZ2q3cX24MCY6-VJ8rvEra5zUNevRY5ZYfSqmifJ5C5eu=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfDIYsFe1ASrhtj-HJxkaCGz6hKl4pWE4ewkgb7XOJX-uwfiUkHvVKs9OOE8sGcTcPyFs2aVl6STkrvs_IYJzQXkvbp8zQJSHa6EQWJ7YVykOEalbyPDoOzT29cszLWK-by6WezwstSqUJe=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfPK4Mz6lJWYVAxRAf7qpGgDInysB0iOM2P8YJ8K1DMq71fmGUu83Lu07fo_lHLYSpKit2w5v0DBhl9QilEH9t6ugqIH-5IHQ9r4APj3D66eg02ptT74q0YUGqE4ZvXt7CtlZym842QbeXz=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcAZeUm-QDMbc5U7z20C1bKLsDMs9uIDWv1XG9EnR_E_NAUoFu4lkF0ey7hZ3M8fFi3o9mPDp03MKeRdpbuAaGPSwbv6V7JyZJoDsD5bi6tA6_6bdO-D0Y2GGzfHOiMYX6dlii6Y0D-OTC0=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdH8xa-tAcmzlzoiy1yMoPv76erBQElhYpNsP7nVemKHTwxxgCR5YnNhNyP33DcMoIft6ShkF2sxi8MX_YgbcqCl0r94T15pyvrK20XXDlfhvkPnxMtxaXlBbNSM7a2IcAzLXwzrmsJDons=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdCjv9BtQVjnkb6mer4laW-6LqXthIaM1dNNSVS_4Id91tjRMS12ZvHuO--Xq5KfTkjS1c_-C8EaqLWh-SXkO9CU29Fk7C3UQjYTfU3kCigD_6oOMgZh7hGcAuPDi8XvUX198Hq3NDE6He5=k-no"
   ]
  },
  {
@@ -814,9 +803,9 @@
   "time": "2026-01-11T10:02:54.361Z",
   "text": "Nádherný hotel s krásnym výhľadom a úžasným wellnessom. Personál bol mimoriadne ochotný, milý a vždy usmiaty. Celý hotel bol dokonale čistý a všetko v ňom príjemne voňalo, čo vytváralo výnimočnú atmosféru. Večera bola skutočným kulinárskym zážitkom – výborné chute, krásne naservírované jedlá a vysoká kvalita surovín. Na úroveň služieb sú ceny viac než priaznivé. Skvelý pobyt, určite sa radi vrátime.",
   "images": [
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLegHEed0TScU_USZfR_Se4RvSxSMQWOmI4bQzyM-2qOK6CfuAD9V3Real8uhzb7XQ1X5jpetkYnY-74s9Mjp2AIEtnU7W-Mv1_YEFRGet9-nf9cwbYlm6kOnz6y1KBkyEz5YBD-Cugengfg=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfsiEp79-jFKLkvkAtI6qt7GP-4pqUfr6Q_cTSmM7_cWvfZuPXQJXDBNgOSe0vvYhuAHTlhlDred8qs76hR_5vxsZxbdWJV040Pmjh8eyvRYpoHCJ_nRr-OlRfR7wBNxX4jODU5QFea8Q=k-no",
-   "https://lh3.googleusercontent.com/grass-cs/AABkmLfW4C6iHjGvlThPR5qgmMxDbMNjPg_JYBYDqeWC6GpOrsXW6c2n15O17hTh_FwDxoUFgrij_mtshELGR1IiGEdF-Ja5VPOUEtMpRbbla9IThchgnKPxCiAYQHb9mV3Duofd4aW1qqF4gUhQ=k-no"
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcV0fQHKAF-al70L6hU6ecf-2azEznyeYUgUjMmjZcEVbrEDZTNMONbgr_KEEpbxs2Klqi49RfRsQbBRsgel89ofsRRSed2xv3Op3p1aT_zaISq_Dcb9FOeniIVZXFINMWHMhwMtcZCEIac=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLe5ExEsJC_E4F-fkp5_4V-ApoEs-OIhy9CuidVxCZ3ZyRu-7c1Wgzm-8UC7RK_fcAOFfeibqxwyrEsX2NmpGpidJ2DyruAcchNi1mUTQPOSwd_h7f7NXdPJQTB4bv0_HzG2poazMNZ9TQ=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdYC-Km9Mb2oWQa7xDorRKjU_xpM_JxZF84-CgHLjsa1nGNby7O3B9pYtEZzhAKCxcBojgT36YN5Qgkur1cODxjwYDSkdD11YMTkNuYkbIcS-p50J18a_FT7DpIbDpoX46baLnYU7FRluCZ=k-no"
   ]
  },
  {
